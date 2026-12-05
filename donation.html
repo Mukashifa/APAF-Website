@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Support All Pakistan Ahl-e-Hadees Federation's welfare, education and community service initiatives through donation.">
+  <title>Donation - All Pakistan Ahl-e-Hadees Federation</title>
+  <script>document.documentElement.classList.add('has-js');</script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500&family=Noto+Nastaliq+Urdu:wght@500;600&family=Playfair+Display:ital,wght@0,600;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+<style>
+.donation-page main > section{padding:90px 7vw}
+#give{background:radial-gradient(circle at 82% 20%,rgba(217,154,139,.22),transparent 34%),radial-gradient(circle at 14% 84%,rgba(18,55,47,.05),transparent 28%),#f6ece4}#give .head h2{color:#c97867}#give .head p{color:#12372f;font-weight:600}.eyebrow{color:#c97867;font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase}
+.head{text-align:center;max-width:760px;margin:0 auto 45px}.head h2{font-size:clamp(2.3rem,4vw,4rem);margin:12px 0;font-family:var(--display)}.head p{color:#5e706b;line-height:1.7}.giving{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;align-items:stretch}.card{border:1px solid #dfe2dc;border-radius:18px;padding:28px 26px;background:#fffaf3;display:flex;flex-direction:column;transition:box-shadow .25s ease,transform .25s ease}.card:hover{box-shadow:0 16px 34px rgba(18,55,47,.1);transform:translateY(-3px)}.icon{width:52px;height:52px;border-radius:50%;background:#f4e7df;color:#c0472f;display:grid;place-items:center;margin-bottom:18px;font-size:1.3rem}.card h3{font-size:1.3rem;margin:0 0 10px;font-family:var(--display);color:#12372f}.card p{color:#5e706b;line-height:1.6;font-size:.9rem;margin:0}
+.support2{background:#12372f;color:#fffaf3}
+.support2 .head2{max-width:720px;margin:0 auto 50px;text-align:center}
+.support2 .head2 h2{font-family:var(--display);font-weight:600;font-size:clamp(2.3rem,4vw,3.6rem);color:#d98a75;margin:0 0 16px;line-height:1.05}
+.support2 .head2 p{color:#fffaf3;font-size:1.05rem;font-weight:500;margin:0}
+.supportgrid2{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.supportcard2{background:#fffdf9;border-radius:22px;padding:34px 26px;color:#12372f;display:flex;flex-direction:column;min-height:270px}
+.supportcard2 .icon2{width:54px;height:54px;margin-bottom:24px}
+.supportcard2 h3{font-size:1.5rem;margin:0 0 14px;font-family:var(--display);line-height:1.12}
+.supportcard2 p{color:#5e706b;line-height:1.6;font-size:.92rem;margin:0}
+.supportcard2 a{color:#12372f;text-decoration:underline;font-weight:700}
+.supportcard2 .tel{color:#c0472f;font-weight:700;text-decoration:none;display:block;margin-top:6px}
+.formsec{background:#f7eee6;background-image:radial-gradient(circle at 90% 8%,rgba(217,154,139,.2),transparent 40%);display:grid;grid-template-columns:.75fr 1.25fr;gap:50px}
+.formsec .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#c0472f}
+.formsec .eyebrow::before{content:"";width:28px;height:2px;background:#c0472f;display:inline-block}
+.formsec h2{font-size:clamp(2.5rem,4vw,4rem);line-height:1.05;margin:16px 0 34px;font-family:var(--display);font-weight:600;color:#12372f;letter-spacing:-.01em}
+.points{display:grid;gap:20px}
+.point{display:flex;gap:16px;align-items:center;padding:14px;border-radius:16px;transition:background .25s ease,transform .25s ease}
+.point:hover{background:#ffffffb0;transform:translateX(4px)}
+.point i{flex:none;width:52px;height:52px;border:1.5px solid #d58a78;border-radius:50%;display:grid;place-items:center;font-style:normal;background:#fdf1ea;color:#c0472f;box-shadow:0 6px 16px rgba(192,71,47,.12)}
+.point i svg{width:24px;height:24px}
+.point strong{display:block;color:#12372f;font-family:var(--display);font-size:1.08rem;font-weight:600;margin-bottom:2px}
+.point span{display:block;color:#5e706b;font-size:.9rem;line-height:1.5}
+form{background:#fffdf9;border:1px solid #ddd9d1;border-radius:20px;padding:28px}.choices{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:15px 0 22px}.choices button{min-height:46px;border:1px solid #ccd5cf;border-radius:8px;background:#fffaf3;color:#12372f;font-weight:700;cursor:pointer}.choices button.active{background:#12372f;color:white}.fields{display:grid;grid-template-columns:1fr 1fr;gap:14px}label{display:grid;gap:6px;font-size:.75rem;font-weight:700;color:#46605a}input,textarea{width:100%;box-sizing:border-box;padding:12px;border:1px solid #d4d9d4;border-radius:8px;background:#fffaf3}textarea{min-height:90px}.full{grid-column:1/-1}.submit{width:100%;margin-top:18px;min-height:52px;border:0;border-radius:999px;background:#d17f6d;color:white;font-weight:800;cursor:pointer}
+@media(max-width:900px){.formsec{grid-template-columns:1fr}.giving{grid-template-columns:1fr 1fr}.supportgrid{grid-template-columns:1fr}.supportgrid2{grid-template-columns:1fr 1fr}}@media(max-width:600px){.giving{grid-template-columns:1fr}.supportgrid2{grid-template-columns:1fr}.choices,.fields{grid-template-columns:1fr 1fr}}
+
+/* Donation ways-to-give: match the subtle institutional texture used on About sections. */
+#give{
+  position:relative;
+  overflow:hidden;
+  background-color:#f6f1e8;
+  background-image:
+    linear-gradient(rgba(18,55,47,.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18,55,47,.032) 1px, transparent 1px),
+    radial-gradient(circle at 8% 12%, rgba(183,101,73,.055), transparent 28%),
+    radial-gradient(circle at 92% 18%, rgba(18,55,47,.045), transparent 32%);
+  background-size:58px 58px,58px 58px,auto,auto;
+}
+#give::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:linear-gradient(90deg,transparent,rgba(18,55,47,.018) 28%,transparent);
+}
+#give>.head,#give>.giving{position:relative;z-index:1}
+#give .head h2{color:#12372f}
+#give .head p{color:#5e706b;font-weight:500}
+.card-title{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.card-title .icon{flex:0 0 52px;margin:0}
+.card-title h3{margin:0}
+.donation-hero-title{font-family:var(--display)}
+</style>
+
+<style id="donation-ways-give-refinement">
+/* Ways to Give — visual refinement only */
+.donation-ways-give{
+  position:relative;
+  overflow:hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(255,255,255,.055) 0 1px, transparent 1.5px),
+    radial-gradient(circle at 82% 68%, rgba(255,255,255,.04) 0 1px, transparent 1.5px),
+    linear-gradient(135deg,#f5f0e6 0%,#f8f4ec 48%,#eee8dc 100%);
+  background-size:22px 22px,31px 31px,100% 100%;
+}
+.donation-ways-give::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.28;
+  background-image:
+    linear-gradient(rgba(26,65,54,.08) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(26,65,54,.08) 1px,transparent 1px);
+  background-size:52px 52px;
+  mask-image:linear-gradient(to bottom,transparent,#000 16%,#000 84%,transparent);
+}
+.donation-ways-give .section-title,
+.donation-ways-give h2,
+.donation-ways-give h3{
+  color:#cf806f !important;
+}
+.donation-ways-give .section-subtitle,
+.donation-ways-give .eyebrow,
+.donation-ways-give .section-kicker{
+  color:#a96c5e !important;
+}
+
+/* Green support section */
+.donation-support,
+.donation-methods,
+.ways-to-support{
+  position:relative;
+  overflow:hidden;
+  background:#174b3d !important;
+}
+.donation-support::before,
+.donation-methods::before,
+.ways-to-support::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.30;
+  background:
+    radial-gradient(circle at 20% 25%,rgba(255,255,255,.12) 0 1px,transparent 1.5px),
+    radial-gradient(circle at 70% 65%,rgba(255,255,255,.08) 0 1px,transparent 1.5px),
+    linear-gradient(rgba(255,255,255,.065) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.065) 1px,transparent 1px);
+  background-size:27px 27px,37px 37px,54px 54px,54px 54px;
+}
+.donation-support > *,
+.donation-methods > *,
+.ways-to-support > *{
+  position:relative;
+  z-index:1;
+}
+.donation-support h2,
+.donation-methods h2,
+.ways-to-support h2{
+  color:#f8f2e8 !important;
+}
+.donation-support .section-subtitle,
+.donation-methods .section-subtitle,
+.ways-to-support .section-subtitle{
+  color:#e2b0a3 !important;
+}
+
+/* White donation cards */
+.donation-support .card,
+.donation-methods .card,
+.ways-to-support .card,
+.donation-support .donation-card,
+.donation-methods .donation-card,
+.ways-to-support .donation-card{
+  position:relative;
+  overflow:hidden;
+  background:#fffdfa !important;
+}
+.donation-support .card::after,
+.donation-methods .card::after,
+.ways-to-support .card::after,
+.donation-support .donation-card::after,
+.donation-methods .donation-card::after,
+.ways-to-support .donation-card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.24;
+  background-image:
+    radial-gradient(circle,rgba(23,75,61,.13) 0 1px,transparent 1.3px),
+    linear-gradient(135deg,transparent 0 47%,rgba(207,128,111,.06) 48% 49%,transparent 50%);
+  background-size:18px 18px,100% 100%;
+}
+
+/* Keep icon + heading on the same starting line */
+.donation-support .card h3,
+.donation-methods .card h3,
+.ways-to-support .card h3,
+.donation-support .donation-card h3,
+.donation-methods .donation-card h3,
+.ways-to-support .donation-card h3{
+  position:relative;
+  z-index:2;
+  display:flex !important;
+  align-items:center !important;
+  gap:12px;
+}
+.donation-support .card h3 svg,
+.donation-methods .card h3 svg,
+.ways-to-support .card h3 svg,
+.donation-support .donation-card h3 svg,
+.donation-methods .donation-card h3 svg,
+.ways-to-support .donation-card h3 svg{
+  flex:0 0 auto;
+  width:30px;
+  height:30px;
+  padding:7px;
+  border-radius:11px;
+  background:#e8f0e9;
+  color:#cf806f !important;
+  stroke:#cf806f !important;
+  box-sizing:content-box;
+}
+.donation-support .card h3 i,
+.donation-methods .card h3 i,
+.ways-to-support .card h3 i,
+.donation-support .donation-card h3 i,
+.donation-methods .donation-card h3 i,
+.ways-to-support .donation-card h3 i{
+  flex:0 0 auto;
+  width:44px;
+  height:44px;
+  display:grid;
+  place-items:center;
+  border-radius:12px;
+  background:#e8f0e9;
+  color:#cf806f !important;
+  font-size:1.1rem;
+}
+
+/* Headings/subheadings in the green section follow the previous section's accent */
+.donation-support .card h3,
+.donation-methods .card h3,
+.ways-to-support .card h3{
+  color:#cf806f !important;
+}
+.donation-support .card p,
+.donation-methods .card p,
+.ways-to-support .card p{
+  position:relative;
+  z-index:2;
+}
+
+/* Remove account-details box from the donation methods/support area */
+.account-details,
+.account-details-box,
+.bank-details,
+.bank-details-box,
+.donation-account-details,
+.donation-bank-details{
+  display:none !important;
+}
+
+/* FINAL DONATION WAYS-TO-GIVE / WAYS-TO-SUPPORT VISUAL REFINEMENT */
+#give{
+  position:relative;
+  overflow:hidden;
+  background:#f7f3eb;
+  background-image:
+    radial-gradient(circle at 12% 18%,rgba(23,75,61,.075) 0 1px,transparent 1.5px),
+    radial-gradient(circle at 84% 72%,rgba(207,128,111,.055) 0 1px,transparent 1.5px),
+    linear-gradient(rgba(23,75,61,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(23,75,61,.045) 1px,transparent 1px);
+  background-size:24px 24px,31px 31px,56px 56px,56px 56px;
+}
+#give::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(circle at 50% 0%,rgba(255,255,255,.65),transparent 55%);
+}
+#give > *{position:relative;z-index:1}
+#give .head h2{
+  color:#cf806f !important;
+}
+#give .head p{
+  color:#5e706b !important;
+}
+#give .card{
+  position:relative;
+  overflow:hidden;
+  background:#fffdfa !important;
+  border:1px solid rgba(23,75,61,.10);
+  box-shadow:0 14px 35px rgba(23,75,61,.06);
+}
+#give .card::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.22;
+  background:
+    radial-gradient(circle,rgba(23,75,61,.12) 0 1px,transparent 1.4px),
+    linear-gradient(135deg,transparent 0 48%,rgba(207,128,111,.07) 49% 50%,transparent 51%);
+  background-size:18px 18px,100% 100%;
+}
+#give .card-title{
+  position:relative;
+  z-index:2;
+  display:flex !important;
+  align-items:center !important;
+  gap:14px !important;
+  margin-bottom:16px;
+}
+#give .card-title .icon{
+  width:46px !important;
+  height:46px !important;
+  flex:0 0 46px;
+  display:grid !important;
+  place-items:center;
+  margin:0 !important;
+  border-radius:14px !important;
+  background:#e8f0e9 !important;
+  border:1px solid rgba(23,75,61,.10);
+  color:#cf806f !important;
+  font-size:1.3rem !important;
+  line-height:1;
+  box-shadow:0 7px 15px rgba(23,75,61,.08);
+}
+#give .card h3{
+  margin:0 !important;
+  color:#cf806f !important;
+  font-family:var(--display);
+  line-height:1.05;
+}
+#give .card p{
+  position:relative;
+  z-index:2;
+}
+
+/* Green Ways to Support section */
+.support2{
+  position:relative;
+  overflow:hidden;
+  background:#12372f !important;
+}
+.support2::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.30;
+  background:
+    radial-gradient(circle at 12% 22%,rgba(255,255,255,.12) 0 1px,transparent 1.5px),
+    radial-gradient(circle at 82% 70%,rgba(255,255,255,.08) 0 1px,transparent 1.5px),
+    linear-gradient(rgba(255,255,255,.055) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(255,255,255,.055) 1px,transparent 1px);
+  background-size:23px 23px,37px 37px,58px 58px,58px 58px;
+}
+.support2 > *{position:relative;z-index:1}
+.support2 .head2 h2{
+  color:#cf806f !important;
+}
+.support2 .head2 p{
+  color:#f7f3eb !important;
+}
+.supportgrid2 .supportcard2{
+  position:relative;
+  overflow:hidden;
+  background:#fffdfa !important;
+  border:1px solid rgba(23,75,61,.10);
+  box-shadow:0 15px 32px rgba(0,0,0,.10);
+}
+.supportgrid2 .supportcard2::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  opacity:.20;
+  background:
+    radial-gradient(circle,rgba(18,55,47,.13) 0 1px,transparent 1.4px),
+    linear-gradient(135deg,transparent 0 48%,rgba(207,128,111,.075) 49% 50%,transparent 51%);
+  background-size:18px 18px,100% 100%;
+}
+.supportgrid2 .supportcard2 .icon2{
+  position:relative;
+  z-index:2;
+  width:48px !important;
+  height:48px !important;
+  padding:9px;
+  margin:0 !important;
+  flex:0 0 auto;
+  border-radius:13px;
+  background:#e8f0e9;
+  box-sizing:border-box;
+}
+.supportgrid2 .supportcard2 h3{
+  position:relative;
+  z-index:2;
+  display:flex !important;
+  align-items:center !important;
+  gap:12px;
+  color:#cf806f !important;
+  margin:0 0 14px !important;
+  min-height:48px;
+}
+.supportgrid2 .supportcard2 h3::before{
+  content:"";
+  width:48px;
+  height:48px;
+  flex:0 0 48px;
+  margin-right:-60px;
+  opacity:0;
+}
+.supportgrid2 .supportcard2{
+  /* Turn each card into a two-row layout: icon + heading, then description. */
+  display:grid !important;
+  grid-template-columns:48px 1fr;
+  column-gap:12px;
+  align-content:start;
+}
+.supportgrid2 .supportcard2 .icon2{
+  grid-column:1;
+  grid-row:1;
+}
+.supportgrid2 .supportcard2 h3{
+  grid-column:2;
+  grid-row:1;
+}
+.supportgrid2 .supportcard2 p,
+.supportgrid2 .supportcard2 a{
+  grid-column:1 / -1;
+}
+.supportgrid2 .supportcard2 p{margin-top:4px !important}
+.supportgrid2 .supportcard2 .tel{margin-top:8px !important}
+
+/* Remove the old bank/account detail box completely. */
+#bank{display:none !important}
+
+/* Donation page final refinements */
+#give .card h3,
+.support2 .supportcard2 h3{
+  color:#12372f !important;
+}
+#give .card-title .icon{
+  color:#cf806f !important;
+}
+.support2 .supportcard2 .icon2{
+  background:#e8f0e9;
+}
+
+/* Tighter donation hero title/subtitle spacing */
+.contact-hero .donation-hero-title{
+  margin-bottom:0 !important;
+}
+.contact-hero .donation-hero-title + p{
+  margin-top:8px !important;
+}
+
+/* Add the same subtle editorial texture language to the contribution/form section */
+.formsec{
+  position:relative;
+  overflow:hidden;
+  background-color:#f7eee6 !important;
+  background-image:
+    radial-gradient(circle at 10% 18%,rgba(18,55,47,.065) 0 1px,transparent 1.5px),
+    radial-gradient(circle at 88% 72%,rgba(192,71,47,.055) 0 1px,transparent 1.5px),
+    linear-gradient(rgba(18,55,47,.038) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(18,55,47,.038) 1px,transparent 1px),
+    radial-gradient(circle at 90% 8%,rgba(217,154,139,.2),transparent 40%);
+  background-size:24px 24px,33px 33px,56px 56px,56px 56px,100% 100%;
+}
+.formsec::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  pointer-events:none;
+  background:radial-gradient(circle at 50% 0%,rgba(255,255,255,.48),transparent 58%);
+  opacity:.7;
+}
+.formsec > *{position:relative;z-index:1}
+</style>
+
+</head>
+<body class="donation-page">
+  <a class="skip-link" href="#donation-main">Skip to donation content</a>
+  <span class="nav-sentinel" aria-hidden="true"></span>
+
+  <header class="site-header is-scrolled" data-header>
+    <a class="brand" href="index.html#top" aria-label="APAF home">
+      <img class="brand-mark" src="assets/shared/apaf-logo.png" alt="" width="58" height="58" decoding="async">
+      <span class="brand-text">
+        <strong>All Pakistan Ahl-e-Hadees Federation</strong>
+      </span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+      <span></span><span></span>
+    </button>
+
+    <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+      <div class="mobile-nav-head">
+        <span>Navigation</span>
+        <button class="nav-close" type="button" aria-label="Close navigation"><span></span><span></span></button>
+      </div>
+      <div class="nav-links">
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About</a>
+        <a href="membership.html">Membership</a>
+        <a href="fatwa.html">Fatwa</a>
+        <a href="index.html#departments">Activities &amp; Events</a>
+        <a href="contact.html">Contact</a>
+        <a href="donation.html" aria-current="page">Donation</a>
+      </div>
+      <div class="nav-actions">
+        <button class="language-toggle" type="button" aria-label="Switch language" aria-pressed="false">
+          <span data-lang-label="en">EN</span>
+          <i aria-hidden="true"></i>
+          <span data-lang-label="ur">اردو</span>
+        </button>
+        <a class="nav-cta" href="membership.html">Become a member <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="mobile-nav-note">Faith · Service · Unity</p>
+    </nav>
+  </header>
+  <button class="nav-backdrop" type="button" aria-label="Close navigation" aria-hidden="true" tabindex="-1"></button>
+
+<main id="donation-main">
+<section class="contact-hero" aria-labelledby="donation-title">
+  <h1 class="donation-hero-title">Donation</h1>
+  <p>Help Strengthen Community Welfare</p>
+</section>
+<section id="give"><div class="head"><h2>Ways to Give</h2><p>Choose the form of giving that speaks to you.</p></div><div class="giving">
+<article class="card"><div class="card-title"><div class="icon">◉</div><h3>Zakat</h3></div><p>A mandatory form of charity for eligible Muslims who meet the required wealth threshold and conditions. It supports those in need as prescribed in Islam.</p></article>
+<article class="card"><div class="card-title"><div class="icon">♡</div><h3>Sadaqa</h3></div><p>Voluntary charity given for the sake of Allah. It can be given at any time and in any amount to help individuals and worthy causes.</p></article>
+<article class="card"><div class="card-title"><div class="icon">✦</div><h3>Fitra</h3></div><p>A charity given at the end of Ramadan before Eid prayer, intended to help those in need participate in Eid with dignity.</p></article>
+<article class="card"><div class="card-title"><div class="icon">⌂</div><h3>Fi Sabil Allah</h3></div><p>Giving in the way of Allah for legitimate causes that bring benefit to the community and help establish goodness and guidance.</p></article></div></section>
+<section class="support2"><div class="head2"><h2>Ways to Support</h2><p>Simple and flexible ways to give.</p></div><div class="supportgrid2">
+<article class="supportcard2"><svg class="icon2" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="9" y="10" width="30" height="20" rx="1.5" stroke="#12372f" stroke-width="2"/><path d="M4 36h40l-3.2-6H7.2L4 36Z" stroke="#12372f" stroke-width="2" stroke-linejoin="round"/><path d="M14 16l7-3" stroke="#3a8f5c" stroke-width="2" stroke-linecap="round"/><path d="M14 22l4-1.7" stroke="#3a8f5c" stroke-width="2" stroke-linecap="round"/><path d="M17 26h8" stroke="#3a8f5c" stroke-width="2" stroke-linecap="round"/></svg><h3>Give Online</h3><p>Make a one-time <a href="#donate">online donation</a></p></article>
+<article class="supportcard2"><svg class="icon2" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 8h18v34H12" stroke="#12372f" stroke-width="2" stroke-linejoin="round"/><path d="M18 8 6 12v28l12-4" stroke="#12372f" stroke-width="2" stroke-linejoin="round"/><circle cx="15" cy="26" r="1.6" fill="#12372f"/><path d="M24 20l7 6-7 6" stroke="#c0472f" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Schedule A Pickup</h3><p>For doorstep collection of cash, cheque or bank draft.</p><a class="tel" href="tel:+923343389339">Call: +92 334 3389 339</a></article>
+<article class="supportcard2"><svg class="icon2" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><rect x="15" y="6" width="18" height="36" rx="3" stroke="#12372f" stroke-width="2"/><path d="M15 33h18" stroke="#12372f" stroke-width="2"/><circle cx="24" cy="37.5" r="1.4" fill="#12372f"/><path d="M19 19l3.5 3.5L29 15" stroke="#3a8f5c" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><h3>Donate Via Mobile Apps</h3><p>Easy Paisa, JazzCash, Upaisa, Bank Islami, HBL, Meezan, Habib Metro</p></article>
+<article class="supportcard2"><svg class="icon2" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M5 18 24 7l19 11" stroke="#12372f" stroke-width="2" stroke-linejoin="round"/><rect x="7" y="18" width="34" height="3" fill="#12372f"/><path d="M10 21v14M18 21v14M30 21v14M38 21v14" stroke="#12372f" stroke-width="2"/><rect x="5" y="35" width="38" height="4" fill="#12372f"/><rect x="19" y="14" width="10" height="5" rx="1" fill="#3a8f5c"/></svg><h3>Bank Transfer</h3><p>Transfer your Zakat and Sadqa in our selected banks.</p><a href="#bank">View Bank Details ↗</a></article></div>
+</section>
+<section class="formsec" id="donate"><div><div class="eyebrow">Make Your Contribution</div><h2>Your support can change someone's future.</h2><div class="points">
+<div class="point"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20.5s-7-4.35-9.5-8.9C.9 8.2 2.4 4.8 5.7 4.1c2-.4 3.9.5 5 2.1 1.1-1.6 3-2.5 5-2.1 3.3.7 4.8 4.1 3.2 7.5-2.5 4.55-7.9 8.9-9.9 8.9Z"/></svg></i><div><strong>Welfare</strong><span>Supporting individuals and families in need.</span></div></div>
+<div class="point"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.2C10.4 5 8 4.4 3.5 4.4v14.3c4.5 0 6.9.6 8.5 1.8 1.6-1.2 4-1.8 8.5-1.8V4.4c-4.5 0-6.9.6-8.5 1.8Z"/><path d="M12 6.2v14.3"/></svg></i><div><strong>Education</strong><span>Empowering people through quality education.</span></div></div>
+<div class="point"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="8.5" cy="8" r="3.2"/><path d="M2.5 19.5c0-3.3 2.7-5.8 6-5.8s6 2.5 6 5.8"/><circle cx="16.8" cy="8.6" r="2.4"/><path d="M15 14c2.6.4 4.5 2.5 4.5 5.5"/></svg></i><div><strong>Community</strong><span>Building stronger communities.</span></div></div>
+<div class="point"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.2"/><path d="m15 9-2 5.3L8 16l2-5.3Z" stroke-linejoin="round"/></svg></i><div><strong>Guidance</strong><span>Spreading knowledge and right guidance.</span></div></div>
+</div></div>
+<form id="donationForm"><strong>I want to give:</strong><div class="choices types"><button type="button" class="active">Zakat</button><button type="button">Sadaqa</button><button type="button">Fitra</button><button type="button">Fi Sabil Allah</button></div><strong>Select Amount (PKR)</strong><div class="choices amounts"><button type="button">1,000</button><button type="button" class="active">5,000</button><button type="button">10,000</button><button type="button">25,000</button></div><div class="fields"><label>Full Name<input required placeholder="Enter your full name"></label><label>Email Address<input required type="email" placeholder="Enter your email"></label><label>Phone Number<input required placeholder="Enter your phone number"></label><label>City<input placeholder="Enter your city"></label><label class="full">Custom Amount (PKR)<input id="amount" type="number" min="1" value="5000"></label><label class="full">Add a Message (Optional)<textarea placeholder="Write a message or note"></textarea></label></div><button class="submit">DONATE NOW ↗</button><p id="msg" style="color:#5e706b;font-size:.85rem"></p></form></section>
+
+<section class="donation-section" id="donation" aria-labelledby="donation-title">
+      <div class="donation-shell">
+        <div class="donation-copy">
+          <p class="section-eyebrow"><span></span> 06 - Support the Mission</p>
+          <h2 id="donation-title">Help Strengthen Community Welfare</h2>
+          <p>Your contribution helps APAF support welfare, education, guidance, and community service initiatives through a trusted platform.</p>
+          <a class="donation-button" href="donation.html">Donate now <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="donation-visual" aria-hidden="true">
+          <div class="donation-visual-frame">
+            <img src="assets/donation/donation-visual.png" alt="" loading="lazy" decoding="async">
+          </div>
+        </div>
+        <div class="donation-membership-cta">
+          <h3 id="home-cta-title">Join Hands for a Stronger Ahl-e-Hadees Community</h3>
+          <a class="home-cta-button" href="membership.html">Become our member <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+</main>
+<footer class="site-footer" aria-labelledby="footer-title">
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <section class="footer-brand">
+        <img src="assets/shared/apaf-logo.png" alt="APAF logo" width="300" height="252" loading="lazy" decoding="async">
+        <div>
+          <h2 id="footer-title">All Pakistan Ahl-e-Hadees Federation</h2>
+          <p>A trusted national platform connecting the Ahl-e-Hadees community through welfare, education, guidance and responsible cooperation.</p>
+        </div>
+      </section>
+
+      <nav class="footer-column" aria-label="Quick links">
+        <h3>Quick Links</h3>
+        <a href="index.html#top">Home</a>
+        <a href="about.html">About</a>
+        <a href="membership.html">Membership</a>
+        <a href="donation.html">Donation</a>
+        <a href="fatwa.html">Fatwa</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <nav class="footer-column" aria-label="Our services">
+        <h3>Our Services</h3>
+        <a href="index.html#departments">Activities &amp; Events</a>
+        <a href="index.html#departments">Welfare</a>
+        <a href="index.html#departments">Education</a>
+        <a href="index.html#departments">Guidance</a>
+        <a href="index.html#departments">Community Services</a>
+      </nav>
+
+      <address class="footer-column footer-contact" id="footer-contact">
+        <h3>Get in Touch</h3>
+        <a href="tel:+923343389339"><span class="footer-contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5 9.5 3l2 5-2 1.5c1 2.1 2.9 4 5 5L16 12l5 2 .5 2.5C20.8 19.2 18.7 21 16 21 8.8 21 3 15.2 3 8c0-2.7 1.8-4.8 4-4.5Z"/></svg></span><span>+92 334 3389 339</span></a>
+        <a href="tel:+923333050772"><span class="footer-contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3.5 9.5 3l2 5-2 1.5c1 2.1 2.9 4 5 5L16 12l5 2 .5 2.5C20.8 19.2 18.7 21 16 21 8.8 21 3 15.2 3 8c0-2.7 1.8-4.8 4-4.5Z"/></svg></span><span>+92 333 3050 772</span></a>
+        <a href="mailto:info@ahlehadeesfederation.org"><span class="footer-contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5.5h17v13h-17z"/><path d="m4 6 8 6 8-6"/></svg></span><span>info@ahlehadeesfederation.org</span></a>
+        <span class="footer-contact-note"><span class="footer-contact-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s6-5.3 6-11a6 6 0 1 0-12 0c0 5.7 6 11 6 11Z"/><circle cx="12" cy="10" r="2"/></svg></span><span>Pakistan</span></span>
+      </address>
+    </div><div class="footer-bottom">
+      <p>© 2026 All Pakistan Ahl-e-Hadees Federation.</p>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </div>
+</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/DrawSVGPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MotionPathPlugin.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/MorphSVGPlugin.min.js"></script>
+  <script src="js/script.js"></script>
+  <script>document.querySelectorAll('.choices').forEach(g=>g.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{g.querySelectorAll('button').forEach(x=>x.classList.remove('active'));b.classList.add('active')})));document.getElementById('donationForm').addEventListener('submit',e=>{e.preventDefault();document.getElementById('msg').textContent='Thank you. Your contribution details are ready to be processed.'})</script>
+</body>
+</html>

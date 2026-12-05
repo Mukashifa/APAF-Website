@@ -1,0 +1,35 @@
+.footer-column a,
+.footer-bottom a,
+.department-explore {
+  position: relative;
+  width: fit-content;
+}
+
+.footer-column a::after,
+.footer-bottom a::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: -3px;
+  left: 0;
+  height: 1px;
+  background: currentColor;
+  transform: scaleX(0);
+  transform-origin: right;
+  transition: transform var(--transition-micro);
+}
+
+.footer-column a:hover::after,
+.footer-column a:focus-visible::after,
+.footer-bottom a:hover::after,
+.footer-bottom a:focus-visible::after {
+  transform: scaleX(1);
+  transform-origin: left;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer-column a::after,
+  .footer-bottom a::after {
+    transition: none;
+  }
+}
